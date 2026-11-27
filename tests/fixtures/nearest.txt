@@ -1,0 +1,9 @@
+Chesapeake City, Chesapeake and Delaware Canal, New Jersey
+Reedy Point, Delaware + Corrections: High(+0:40 *0.50) Low(-1:09 *0.50)
+Units are feet
+
+Monday 2024-07-01   
+   Low Tide:   5:15 UTC   0.3
+  High Tide:  12:34 UTC   2.7
+   Low Tide:  17:22 UTC   0.1
+

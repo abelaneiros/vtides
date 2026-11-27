@@ -1,0 +1,27 @@
+Baltimore (Fort McHenry), Maryland
+Units are feet
+
+Monday 2024-07-01   
+Sunrise  9:43 UTC, Sunset  0:36 UTC
+Moonrise  5:57 UTC, Moonset 20:36 UTC
+   Low Tide:   0:34 UTC   0.2
+  High Tide:   7:27 UTC   2.0
+   Low Tide:  14:45 UTC   0.6
+  High Tide:  19:07 UTC   1.2
+
+Tuesday 2024-07-02   
+Sunrise  9:44 UTC, Sunset  0:36 UTC
+Moonrise  6:30 UTC, Moonset 21:50 UTC
+   Low Tide:   1:19 UTC   0.2
+  High Tide:   8:25 UTC   2.1
+   Low Tide:  15:53 UTC   0.6
+  High Tide:  20:07 UTC   1.1
+
+Wednesday 2024-07-03   
+Sunrise  9:44 UTC, Sunset  0:36 UTC
+Moonrise  7:10 UTC, Moonset 23:00 UTC
+   Low Tide:   2:06 UTC   0.2
+  High Tide:   9:20 UTC   2.1
+   Low Tide:  16:52 UTC   0.5
+  High Tide:  21:07 UTC   1.0
+

@@ -1,0 +1,31 @@
+[package]
+name = "vtides"
+version = "1.0.0"
+edition = "2021"
+license = "GPL-2.0-or-later"
+authors = ["Abel ANEIROS", "Michael Hopper (WXTide32)", "David Flater (XTide)"]
+description = "Harmonic tide and current predictions: a Rust fork of WXTide32 4.7"
+readme = "README.md"
+build = "build.rs"
+
+[lib]
+name = "vtides"
+path = "src/lib.rs"
+
+[[bin]]
+name = "vtides"
+path = "src/main.rs"
+
+[dependencies]
+chrono = { version = "0.4", default-features = false, features = ["std"] }
+chrono-tz = { version = "0.10", features = ["case-insensitive"] }
+iana-time-zone = "0.1"
+
+[build-dependencies]
+embed-resource = "3"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+strip = true

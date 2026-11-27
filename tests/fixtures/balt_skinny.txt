@@ -1,0 +1,15 @@
+Baltimore (Fort McHenry), Maryland
+Units are feet, timezone is UTC
+
+Monday 07-01   
+   Low Tide:  0034   0.2
+  High Tide:  0727   2.0
+   Low Tide:  1445   0.6
+  High Tide:  1907   1.2
+
+Tuesday 07-02   
+   Low Tide:  0119   0.2
+  High Tide:  0825   2.1
+   Low Tide:  1553   0.6
+  High Tide:  2007   1.1
+

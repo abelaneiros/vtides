@@ -1,0 +1,17 @@
+Baltimore (Fort McHenry), Maryland + Corrections: High(+1:00 *1.10) Low(+0:30 -0.20)
+Baltimore (Fort McHenry), Maryland
+  + Corrections: High(+1:00 *1.10) Low(+0:30 -0.20)
+Units are feet
+
+Monday 2024-07-01   
+   Low Tide:   1:05 UTC  -0.0
+  High Tide:   8:27 UTC   2.2
+   Low Tide:  15:15 UTC   0.4
+  High Tide:  20:07 UTC   1.3
+
+Tuesday 2024-07-02   
+   Low Tide:   1:49 UTC  -0.0
+  High Tide:   9:25 UTC   2.3
+   Low Tide:  16:23 UTC   0.4
+  High Tide:  21:07 UTC   1.2
+

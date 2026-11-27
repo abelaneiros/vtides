@@ -1,0 +1,14 @@
+Baltimore (Fort McHenry), Maryland
+Units are feet
+
+Monday 1990-12-31   Full Moon
+   Low Tide:   5:46 UTC  -0.1
+  High Tide:  10:16 UTC   0.6
+   Low Tide:  16:22 UTC  -0.5
+  High Tide:  23:20 UTC   1.5
+
+Tuesday 1991-01-01   
+   Low Tide:   6:33 UTC  -0.1
+  High Tide:  11:15 UTC   0.7
+   Low Tide:  17:26 UTC  -0.5
+

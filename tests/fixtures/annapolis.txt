@@ -1,0 +1,14 @@
+Annapolis, Maryland
+Units are feet
+
+Monday 2024-07-01   
+  High Tide:   6:19 UTC   1.7
+   Low Tide:  12:59 UTC   0.7
+  High Tide:  17:51 UTC   1.0
+   Low Tide:  23:44 UTC   0.3
+
+Tuesday 2024-07-02   
+  High Tide:   7:16 UTC   1.8
+   Low Tide:  14:13 UTC   0.6
+  High Tide:  18:52 UTC   1.0
+

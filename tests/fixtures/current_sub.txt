@@ -1,0 +1,24 @@
+Agate Pass, North End of, Washington Current
+Admiralty Inlet, Washington Current
+  + Corrections: High(-1:00 *0.80) Low(+0:59 *0.69)
+Units are knots
+
+Monday 2024-07-01   
+Slack Water:   2:40 UTC  -0.0
+  Max Flood:   4:20 UTC   1.0
+Slack Water:   7:20 UTC   0.0
+    Max Ebb:  13:01 UTC  -2.5
+Slack Water:  15:55 UTC   0.0
+  Max Flood:  18:03 UTC   1.7
+Slack Water:  22:32 UTC  -0.0
+
+Tuesday 2024-07-02   
+    Max Ebb:   2:06 UTC  -0.9
+Slack Water:   3:56 UTC   0.0
+  Max Flood:   5:19 UTC   0.7
+Slack Water:   7:54 UTC  -0.0
+    Max Ebb:  13:53 UTC  -2.6
+Slack Water:  16:45 UTC   0.0
+  Max Flood:  19:01 UTC   2.0
+Slack Water:  23:45 UTC  -0.0
+

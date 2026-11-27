@@ -1,0 +1,40 @@
+vtides - a fork of WXTide32 4.7, ported to Rust.
+
+Modification notice (GNU GPL version 2, section 2a):
+    This program was modified by Abel ANEIROS in 2026. It is derived from
+    WXTide32 4.7 (February 25, 2007) by Michael Hopper, http://WXTide32.com,
+    which is based on XTide 1.6.2 by David Flater.
+
+    Changes: the C source code of WXTide32 was rewritten in Rust; the Windows
+    graphical interface, the setup program and the WinHelp files were removed;
+    the command line text outputs (-text, -calen, -incremental, -banner,
+    -textascii, -list, -stats, -raw, -check) are kept with the same switches
+    and configuration file format; time zones use the IANA rules from
+    chrono-tz; the 1970-2038 date limit was removed (dates are limited only by
+    the harmonics files); subordinate stations work without -hfile.
+
+    Copyright (C) 2026 Abel ANEIROS
+    Copyright (C) 1998-2007 Michael Hopper
+    Copyright (C) 1996-1997 David Flater and the XTide contributors
+
+    vtides is free software; you can redistribute it and/or modify it under the
+    terms of the GNU General Public License as published by the Free Software
+    Foundation; either version 2 of the License, or (at your option) any later
+    version. See the file COPYING.
+
+    This program is distributed in the hope that it will be useful, but WITHOUT
+    ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or
+    FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for
+    more details.
+
+Data files (assets/):
+    harmonics-2004-06-14.tcd, harm_msc and harmonic.idx are distributed
+    unchanged from WXTide32 4.7. The harmonic constants come from XTide
+    (http://www.flaterco.com/xtide/) and are provided without any warranty.
+    U.K. harmonic constants are derived from data of the British
+    Oceanographic Data Centre; see docs/help.md (Overview) for the conditions.
+    The tide prediction algorithm was developed with United States Government
+    funding, so no proprietary rights can be attached to it.
+
+    *** DO NOT RELY ON THE PREDICTIONS OF THIS PROGRAM FOR DECISIONS THAT CAN
+    *** RESULT IN HARM TO ANYONE OR ANYTHING.

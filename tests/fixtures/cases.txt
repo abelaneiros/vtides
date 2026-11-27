@@ -1,0 +1,46 @@
+balt_text	-nowarn -utc -location "Baltimore (Fort McHenry), Maryland" -gstart 2024:07:01:00:00 -text 3
+balt_calen	-nowarn -utc -location "Baltimore (Fort McHenry), Maryland" -gstart 2024:07:01:00:00 -calen
+balt_calen2	-nowarn -utc -location "Baltimore (Fort McHenry), Maryland" -gstart 2025:01:15:00:00 -calen 2
+balt_banner	-nowarn -utc -location "Baltimore (Fort McHenry), Maryland" -gstart 2024:07:01:00:00 -banner -text 30
+balt_banner_mark	-nowarn -utc -location "Baltimore (Fort McHenry), Maryland" -gstart 2024:07:01:00:00 -banner -text 30 -mark 1.0 -middle -mllw
+balt_incr	-nowarn -utc -location "Baltimore (Fort McHenry), Maryland" -gstart 2024:07:01:00:00 -incremental 30 -numdays 1
+balt_incr_csv	-nowarn -utc -location "Baltimore (Fort McHenry), Maryland" -gstart 2024:07:01:00:00 -incremental -numdays 1 -csv
+balt_csv	-nowarn -utc -location "Baltimore (Fort McHenry), Maryland" -gstart 2024:07:01:00:00 -text 2 -csv
+balt_ascii	-nowarn -utc -location "Baltimore (Fort McHenry), Maryland" -gstart 2024:07:01:00:00 -textascii
+balt_ascii_graph	-nowarn -utc -location "Baltimore (Fort McHenry), Maryland" -gstart 2024:07:01:00:00 -textascii -graph
+balt_ascii_nofill	-nowarn -utc -location "Baltimore (Fort McHenry), Maryland" -gstart 2024:07:01:00:00 -textascii -graph -nofill -mark 1.2 -middle -nolines
+balt_stats	-nowarn -utc -location "Baltimore (Fort McHenry), Maryland" -gstart 2024:07:01:00:00 -stats 2024:07:03:00:00
+balt_raw	-nowarn -utc -location "Baltimore (Fort McHenry), Maryland" -gstart 2024:07:01:00:00 -raw 2024:07:01:12:00 1:00
+balt_sunmoon	-nowarn -utc -location "Baltimore (Fort McHenry), Maryland" -gstart 2024:07:01:00:00 -text 3 -sunmoon
+balt_mark	-nowarn -utc -location "Baltimore (Fort McHenry), Maryland" -gstart 2024:07:01:00:00 -text 2 -mark 1.0
+balt_24_weekday	-nowarn -utc -location "Baltimore (Fort McHenry), Maryland" -gstart 2024:07:01:00:00 -text 2 -24 -weekday
+balt_thin	-nowarn -utc -location "Baltimore (Fort McHenry), Maryland" -gstart 2024:07:01:00:00 -text 2 -thin
+balt_skinny	-nowarn -utc -location "Baltimore (Fort McHenry), Maryland" -gstart 2024:07:01:00:00 -text 2 -skinny
+balt_datemdy	-nowarn -utc -location "Baltimore (Fort McHenry), Maryland" -gstart 2024:07:01:00:00 -text 2 -datemdy
+balt_tz	-nowarn -location "Baltimore (Fort McHenry), Maryland" -gstart 2024:07:01:00:00 -text 2 -tz -5:00
+balt_tz24	-nowarn -location "Baltimore (Fort McHenry), Maryland" -gstart 2024:07:01:00:00 -text 2 -tz +5:30 -24
+balt_loctz	-nowarn -loctz -location "Baltimore (Fort McHenry), Maryland" -gstart 2024:07:01:00:00 -text 2
+balt_loctz_calen	-nowarn -loctz -location "Baltimore (Fort McHenry), Maryland" -gstart 2024:07:01:00:00 -calen
+balt_units_m	-nowarn -utc -location "Baltimore (Fort McHenry), Maryland" -gstart 2024:07:01:00:00 -text 2 -units m
+balt_offsets	-nowarn -utc -location "Baltimore (Fort McHenry), Maryland" -gstart 2024:07:01:00:00 -text 2 -htoff 1:00 -ltoff 0:30 -hloff x1.1 -lloff -0.2
+balt_offsets_custom	-nowarn -utc -location "Baltimore (Fort McHenry), Maryland" -custname "My Dock" -gstart 2024:07:01:00:00 -text 2 -htoff -0:20 -ltoff -0:20 -hloff 0.5 -lloff 0.5
+balt_yearend	-nowarn -utc -location "Baltimore (Fort McHenry), Maryland" -gstart 1990:12:31:00:00 -text 2
+balt_1971	-nowarn -utc -location "Baltimore (Fort McHenry), Maryland" -gstart 1971:01:01:00:00 -text 2
+balt_2037	-nowarn -utc -location "Baltimore (Fort McHenry), Maryland" -gstart 2037:12:01:00:00 -text 3
+balt_check	-nowarn -utc -location "Baltimore (Fort McHenry), Maryland" -check 2000
+balt_uutc	-nowarn -utc -uutc -location "Baltimore (Fort McHenry), Maryland" -gstart 2024:07:01:12:00 -text 1
+annapolis	-nowarn -utc -location "Annapolis" -gstart 2024:07:01:00:00 -text 2
+current_race	-nowarn -utc -location "The Race, Long Island Sound, New York Current" -gstart 2024:07:01:00:00 -text 2
+current_race_calen	-nowarn -utc -location "The Race, Long Island Sound, New York Current" -gstart 2024:07:01:00:00 -calen
+current_race_banner	-nowarn -utc -location "The Race, Long Island Sound, New York Current" -gstart 2024:07:01:00:00 -banner -text 25
+current_race_ascii	-nowarn -utc -location "The Race, Long Island Sound, New York Current" -gstart 2024:07:01:00:00 -textascii -graph
+current_sub	-nowarn -utc -hfile harmonics-2004-06-14.tcd -location "Agate Pass, North End of, Washington Current" -gstart 2024:07:01:00:00 -text 2
+keywest_sub	-nowarn -utc -hfile harmonics-2004-06-14.tcd -location "Key West, south side, Hawk Channel, Florida" -gstart 2024:07:01:00:00 -text 3
+keywest_sub0	-nowarn -utc -hfile harmonics-2004-06-14.tcd -subproc 0 -location "Key West, south side, Hawk Channel, Florida" -gstart 2024:07:01:00:00 -text 3
+keywest_sub_calen	-nowarn -utc -hfile harmonics-2004-06-14.tcd -location "Key West, south side, Hawk Channel, Florida" -gstart 2024:07:01:00:00 -calen
+keywest_sub_incr	-nowarn -utc -hfile harmonics-2004-06-14.tcd -location "Key West, south side, Hawk Channel, Florida" -gstart 2024:07:01:00:00 -incremental 60 -numdays 1
+aden	-nowarn -utc -location "Aden, Yemen" -gstart 2024:07:01:00:00 -text 3
+aden_calen	-nowarn -utc -location "Aden, Yemen" -gstart 2024:07:01:00:00 -calen
+nearest	-nowarn -utc -hfile harmonics-2004-06-14.tcd -nearest -75.4836 39.3184 -gstart 2024:07:01:00:00 -text 1
+list	-nowarn -list
+list2	-nowarn -list 2

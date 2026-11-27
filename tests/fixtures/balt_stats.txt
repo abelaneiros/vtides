@@ -1,0 +1,8 @@
+0% done5% done10% done15% done20% done25% done30% done35% done40% done45% done50% done55% done60% done65% done70% done75% done80% done85% done90% done95% done100% done
+
+Baltimore (Fort McHenry), Maryland
+Units are feet
+Stats from 2024-07-01 0:00 UTC to 2024-07-03 0:00 UTC
+Minimum tide level was 0.180597 at 2024-07-02 1:19 UTC
+Maximum tide level was 2.084678 at 2024-07-02 8:26 UTC
+Mean tide level was 1.037576

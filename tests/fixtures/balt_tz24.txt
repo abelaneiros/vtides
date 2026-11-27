@@ -1,0 +1,14 @@
+Baltimore (Fort McHenry), Maryland
+Units are feet, timezone is UTC+5:30
+
+Monday 2024-07-01   
+   Low Tide:   6:04   0.2
+  High Tide:  12:57   2.0
+   Low Tide:  20:15   0.6
+
+Tuesday 2024-07-02   
+  High Tide:   0:37   1.2
+   Low Tide:   6:49   0.2
+  High Tide:  13:55   2.1
+   Low Tide:  21:23   0.6
+

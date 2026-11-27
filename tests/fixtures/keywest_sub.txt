@@ -1,0 +1,21 @@
+Key West, south side, Hawk Channel, Florida
+Key West (Naval Base), Florida + Corrections: High(+0:52 *1.07) Low(+0:30 *0.92)
+Units are feet
+
+Monday 2024-07-01   
+   Low Tide:   3:51 UTC   0.4
+  High Tide:  11:07 UTC   2.1
+   Low Tide:  17:53 UTC  -0.1
+
+Tuesday 2024-07-02   
+  High Tide:   1:08 UTC   1.0
+   Low Tide:   4:42 UTC   0.5
+  High Tide:  12:01 UTC   2.2
+   Low Tide:  18:52 UTC  -0.2
+
+Wednesday 2024-07-03   
+  High Tide:   2:13 UTC   1.0
+   Low Tide:   5:34 UTC   0.5
+  High Tide:  12:54 UTC   2.3
+   Low Tide:  19:46 UTC  -0.3
+

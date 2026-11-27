@@ -1,0 +1,28 @@
+Key West, south side, Hawk Channel, Florida
+Key West (Naval Base), Florida + Corrections: High(+0:52 *1.07) Low(+0:30 *0.92)
+Units are feet
+
+  1.08  0:00 UTC 2024-07-01
+  0.96  1:00 UTC 
+  0.72  2:00 UTC 
+  0.51  3:00 UTC 
+  0.45  4:00 UTC 
+  0.54  5:00 UTC 
+  0.76  6:00 UTC 
+  1.08  7:00 UTC 
+  1.43  8:00 UTC 
+  1.74  9:00 UTC 
+  1.96 10:00 UTC 
+  2.06 11:00 UTC 
+  1.98 12:00 UTC 
+  1.68 13:00 UTC 
+  1.21 14:00 UTC 
+  0.67 15:00 UTC 
+  0.22 16:00 UTC 
+ -0.05 17:00 UTC 
+ -0.13 18:00 UTC 
+ -0.05 19:00 UTC 
+  0.12 20:00 UTC 
+  0.33 21:00 UTC 
+  0.56 22:00 UTC 
+  0.79 23:00 UTC 

@@ -1,0 +1,22 @@
+The Race, Long Island Sound, New York Current
+Units are knots
+
+Monday 2024-07-01   
+    Max Ebb:   2:48 UTC  -3.3
+Slack Water:   6:14 UTC  -0.0
+  Max Flood:   9:00 UTC   2.5
+Slack Water:  12:15 UTC  -0.0
+    Max Ebb:  15:11 UTC  -2.8
+Slack Water:  18:17 UTC   0.0
+  Max Flood:  21:18 UTC   2.9
+
+Tuesday 2024-07-02   
+Slack Water:   0:38 UTC  -0.0
+    Max Ebb:   3:47 UTC  -3.4
+Slack Water:   7:14 UTC  -0.0
+  Max Flood:  10:03 UTC   2.6
+Slack Water:  13:17 UTC  -0.0
+    Max Ebb:  16:10 UTC  -2.8
+Slack Water:  19:16 UTC   0.0
+  Max Flood:  22:17 UTC   2.9
+

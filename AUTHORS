@@ -1,0 +1,32 @@
+vtides authors and credits
+==========================
+
+vtides (2026)
+    Abel ANEIROS - fork of WXTide32 4.7 and port of its tide engine and text
+    outputs to Rust.
+
+WXTide32 (1998-2007), the program vtides is forked from
+    Michael (Mike) Hopper - http://WXTide32.com
+
+XTide 1.6.2 (1996-1997), on which WXTide32 is based
+    David Flater - http://www.flaterco.com/xtide/
+    Also starring: Jef Poskanzer, Jack Greenbaum, Rob Miracle, Geoff Kuenning,
+    Dale DePriest, Paul Roberts, Alex Jones, Jeff Dairiki, Dean Pentcheff and
+    Eric Rosen.
+
+WinTide (1996)
+    Paul Roberts. Much of the WXTide32 help text comes from WinTide.
+
+Other contributors credited by WXTide32/WinTide
+    Andrew Davidson, Karl Hahn, Bob Kenney, Greg Seidman, C. Jeffery Small,
+    Frank Smith, Tom Varga and Georg Vollmers.
+
+libtcd (binary TCD harmonics format)
+    Jan C. Depner (U.S. Naval Oceanographic Office), public domain;
+    maintained by David Flater.
+
+Sun and moon algorithms (skycalc)
+    John Thorstensen, Dartmouth College.
+
+Subordinate station data
+    Hans Pieper (DOS Tide 2.4), included in the WXTide32 station index.
